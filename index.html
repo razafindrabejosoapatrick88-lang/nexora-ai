@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000">
+<title>NEXORA AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg style="display:none"><symbol id="bot" viewBox="0 0 120 120">
+ <line x1="60" y1="8" x2="60" y2="22" class="ln"/><circle cx="60" cy="8" r="4" class="glow"/>
+ <rect x="24" y="22" width="72" height="62" rx="22" class="hd"/>
+ <rect x="32" y="36" width="56" height="32" rx="14" class="fc"/>
+ <g class="eyes"><ellipse class="eye" cx="48" cy="52" rx="6" ry="7"/><ellipse class="eye" cx="72" cy="52" rx="6" ry="7"/></g>
+ <path class="mouth" d="M50 64 Q60 70 70 64"/>
+ <rect x="40" y="88" width="40" height="22" rx="10" class="hd"/>
+ <circle cx="60" cy="99" r="4" class="glow"/>
+</symbol></svg>
+
+<section id="intro">
+ <svg class="bot big"><use href="#bot"/></svg>
+ <h1>NEXORA AI</h1>
+ <p class="slogan">One Assistant – All Languages.</p>
+ <p class="by">By Mario.S</p>
+ <button id="skip" class="ghost">IGNORER INTRO</button>
+ <p id="introHint" class="hint" hidden>Touchez l'écran pour activer la voix</p>
+</section>
+
+<main id="app" hidden>
+ <header><b>NEXORA AI</b><span id="status">Prêt</span></header>
+ <div class="stage">
+  <svg id="robot" class="bot" data-emo="neutral"><use href="#bot"/></svg>
+  <canvas id="wave" width="300" height="40"></canvas>
+ </div>
+ <div id="chat" aria-live="polite"></div>
+ <div id="modebar" hidden></div>
+ <form id="form">
+  <button type="button" id="mic" class="mic" aria-label="Microphone">🎤</button>
+  <input id="input" placeholder="Écrire ou parler…" autocomplete="off">
+  <button type="submit" class="send">Envoyer</button>
+  <button type="button" id="stop" class="ghost" aria-label="Arrêter la voix">⏹</button>
+ </form>
+ <nav>
+  <button data-mode="news">Actualités</button>
+  <button data-mode="edu">Éducation</button>
+  <button data-mode="history">Histoire</button>
+  <button data-mode="humor">Humour</button>
+  <button data-mode="library">Bibliothèque</button>
+  <button data-mode="hist">Historique</button>
+  <button data-mode="settings">Paramètres</button>
+ </nav>
+</main>
+
+<aside id="panel" hidden><div class="sheet"><button id="close" class="ghost">Fermer ✕</button><div id="panelBody"></div></div></aside>
+<script src="script.js"></script>
+</body>
+</html>
